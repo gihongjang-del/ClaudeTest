@@ -27,10 +27,17 @@ def test_divide_by_zero():
         pass
 
 
+def test_power():
+    assert calculator.power(2, 3) == 8
+    assert calculator.power(5, 2) == 25
+    assert calculator.power(10, 0) == 1
+
+
 if __name__ == "__main__":
     test_add()
     test_subtract()
     test_multiply()
     test_divide()
     test_divide_by_zero()
+    test_power()
     print("모든 테스트 통과!")

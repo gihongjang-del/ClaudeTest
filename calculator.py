@@ -23,8 +23,14 @@ def divide(a: float, b: float) -> float:
     return a / b
 
 
+def power(a: float, b: float) -> float:
+    """a의 b제곱을 계산한다."""
+    return a ** b
+
+
 if __name__ == "__main__":
     print("2 + 3 =", add(2, 3))
     print("10 - 4 =", subtract(10, 4))
     print("6 * 7 =", multiply(6, 7))
     print("20 / 5 =", divide(20, 5))
+    print("2 ^ 3 =", power(2, 3))
